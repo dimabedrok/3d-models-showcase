@@ -37,3 +37,4 @@
 | m31 | parking-lot (1).zip | 7Z, JPEG | [models/m31-parking-lot-(1)](models/m31-parking-lot-(1)) |
 | m32 | road-side-gas-station.zip | JPEG, RAR | [models/m32-road-side-gas-station](models/m32-road-side-gas-station) |
 | m33 | the-prison.zip | 7Z, JPEG | [models/m33-the-prison](models/m33-the-prison) |
+| m34 | prentice-womens-hospital | FBX, PNG | [models/m34-prentice-womens-hospital](models/m34-prentice-womens-hospital) |
